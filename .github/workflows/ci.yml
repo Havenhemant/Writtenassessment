@@ -1,0 +1,12 @@
+name: CI Learning Activity
+
+on: [push]
+
+jobs:
+  hello-world-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say Hello
+        run: |
+          echo "Hello World! My first workflow is working!"
+          echo "This is running on a GitHub runner!"
